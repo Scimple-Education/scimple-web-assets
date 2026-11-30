@@ -13,7 +13,7 @@ window.XFLIX_CONFIG = {
   seasonPattern: '^(.*?)\\s*[:\\-\\u2013\\u2014]?\\s*\\(?((?:19|20)\\d{2})\\)?(?:\\s*\\((?:Enduring|Replay)\\))?\\s*$',
 
   // Optional logo image (PNG or SVG with a transparent background). Without it XFlix shows a text logo.
-  // logoUrl: 'https://cdn.jsdelivr.net/gh/CriticalCareNow/scimple-web-assets@RELEASE/xflix/assets/xflix-logo.png',
+  // logoUrl: 'https://cdn.jsdelivr.net/gh/Scimple-Education/scimple-web-assets@RELEASE/xflix/assets/xflix-logo.png',
 
   // "Claim CME" buttons. Keys are the exact course title, then the exact folder title.
   // Use '*' for a button on the course banner instead of on one folder.

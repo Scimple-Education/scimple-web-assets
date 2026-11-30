@@ -10,7 +10,7 @@ window.XFLIX_CONFIG = {
 
 (function () {
   var RELEASE = '6a4c00f931df90556a52d0b9b5a5c566961b25bb'; // XFlix 1.2.0
-  var BASE = 'https://cdn.jsdelivr.net/gh/CriticalCareNow/scimple-web-assets@' + RELEASE + '/xflix/';
+  var BASE = 'https://cdn.jsdelivr.net/gh/Scimple-Education/scimple-web-assets@' + RELEASE + '/xflix/';
   var head = document.head || document.documentElement;
   function load(file, next) {
     var s = document.createElement('sc' + 'ript');
